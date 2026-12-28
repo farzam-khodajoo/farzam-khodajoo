@@ -1,17 +1,15 @@
 <h1 align="center">Farzam Khodajoo</h1>
 
 <p align="center">
-  Biomedical engineer with a grain of salt, working where medical imaging, machine perception, and assistive hardware meet.
+  I'm a biomedical engineer with a grain of salt, working where medicine, computation, and hardware meet.
 </p>
 
 <p align="center">
-  Available for consulting and open roles. Open to relocating internationally with work visa sponsorship.
+  My focus sits across medical imaging, 3D perception, neural interfaces, and assistive hardware. I enjoy turning complex scans, signals, and physical systems into tools that are useful in the real world.
 </p>
 
-<h2 align="center">Expertise</h2>
-
 <p align="center">
-  Medical imaging &nbsp;·&nbsp; 3D perception &nbsp;·&nbsp; Neural interfaces &nbsp;·&nbsp; Assistive hardware
+  I'm available for consulting and open roles, and open to relocating internationally with work visa sponsorship.
 </p>
 
 <p align="center">
@@ -27,5 +25,13 @@
 <h2 align="center">Find me on</h2>
 
 <p align="center">
-  <a href="https://farzam-khodajoo.com">Website</a> · <a href="https://www.linkedin.com/in/farzam-khodajoo/">LinkedIn</a> · <a href="mailto:arsham.khodajoo@gmail.com">Email</a> · <a href="https://farzam-khodajoo.github.io">Blog</a> · <a href="https://x.com/FarzamBored">X</a>
+  <a href="https://farzam-khodajoo.com" title="Website"><img src="https://api.iconify.design/tabler/world.svg?color=%235BC0BE" width="24" height="24" alt="Website" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/farzam-khodajoo/" title="LinkedIn"><img src="https://api.iconify.design/tabler/brand-linkedin.svg?color=%235BC0BE" width="24" height="24" alt="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:arsham.khodajoo@gmail.com" title="Email"><img src="https://api.iconify.design/tabler/mail.svg?color=%235BC0BE" width="24" height="24" alt="Email" /></a>
+  &nbsp;&nbsp;
+  <a href="https://farzam-khodajoo.github.io" title="Blog"><img src="https://api.iconify.design/tabler/rss.svg?color=%235BC0BE" width="24" height="24" alt="Blog" /></a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/FarzamBored" title="X"><img src="https://api.iconify.design/tabler/brand-x.svg?color=%235BC0BE" width="24" height="24" alt="X" /></a>
 </p>
