@@ -31,7 +31,5 @@
   &nbsp;&nbsp;
   <a href="mailto:arsham.khodajoo@gmail.com" title="Email"><img src="https://api.iconify.design/tabler/mail.svg?color=%235BC0BE" width="24" height="24" alt="Email" /></a>
   &nbsp;&nbsp;
-  <a href="https://farzam-khodajoo.github.io" title="Blog"><img src="https://api.iconify.design/tabler/rss.svg?color=%235BC0BE" width="24" height="24" alt="Blog" /></a>
-  &nbsp;&nbsp;
   <a href="https://x.com/FarzamBored" title="X"><img src="https://api.iconify.design/tabler/brand-x.svg?color=%235BC0BE" width="24" height="24" alt="X" /></a>
 </p>
